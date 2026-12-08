@@ -143,7 +143,7 @@
                   "blocks": {}
                 },
                 "giftnote_engine_for_gifting_button_KR868w": {
-                  "type": "shopify://apps/giftnote-engine-for-gifting/blocks/button/37eb4f2f-4979-41f3-a677-fa25a2a97659",
+                  "type": "shopify://apps/giftnote/blocks/button/37eb4f2f-4979-41f3-a677-fa25a2a97659",
                   "disabled": true,
                   "settings": {
                     "add_label": "Add a gift message 🎁",
@@ -172,6 +172,10 @@
                     "exclusion_tags": "",
                     "custom_styles": ""
                   }
+                },
+                "judge_me_reviews_preview_badge_EdyLCM": {
+                  "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+                  "settings": {}
                 },
                 "custom_liquid_P7LtYH": {
                   "type": "custom-liquid",
@@ -277,6 +281,7 @@
               "block_order": [
                 "text_xrnftG",
                 "giftnote_engine_for_gifting_button_KR868w",
+                "judge_me_reviews_preview_badge_EdyLCM",
                 "custom_liquid_P7LtYH",
                 "custom_liquid_ktf4mK",
                 "text_MUGEMA",
@@ -336,7 +341,7 @@
               "block_order": []
             },
             "giftnote_engine_for_gifting_button_mzgTEK": {
-              "type": "shopify://apps/giftnote-engine-for-gifting/blocks/button/37eb4f2f-4979-41f3-a677-fa25a2a97659",
+              "type": "shopify://apps/giftnote/blocks/button/37eb4f2f-4979-41f3-a677-fa25a2a97659",
               "disabled": true,
               "settings": {
                 "add_label": "Add a gift message 🎁",

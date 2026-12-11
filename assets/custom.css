@@ -175,3 +175,20 @@ header-actions {
 }
 
 /* Scroll Animations */
+
+/* Header currency selector: plain text like the menu links, not a filled button (task 2026-12-11) */
+.dropdown-localization .dropdown-localization__button.button,
+.dropdown-localization .dropdown-localization__button.button:hover {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: auto;
+  padding-block: 0;
+  padding-inline: var(--padding-2xs);
+  background-color: transparent;
+  color: inherit;
+  box-shadow: none;
+  border-radius: 0;
+  font-family: var(--menu-localization-font);
+  font-size: var(--menu-localization-font-size);
+}

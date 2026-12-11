@@ -21,8 +21,9 @@
 {% endstyle %}
 
 {% liquid
+  # The engraved frame needs the dog's name from its product page, so no quick add (Dec 11 2026).
   assign has_quick_add = false
-  if settings.quick_add and product.available
+  if settings.quick_add and product.available and product.template_suffix != 'frame'
     assign has_quick_add = true
   endif
 

@@ -27,7 +27,10 @@
       {%- endif -%}
     </div>
     {%  if settings.quick_add or settings.mobile_quick_add %}
+      {% comment %} The engraved frame needs the dog's name from its product page, so no quick add (Dec 11 2026). {% endcomment %}
+      {% unless product.template_suffix == 'frame' %}
       {% render 'quick-add', product: product, section_id: section.id %}
+      {% endunless %}
     {% endif %}
   {% endunless %}
 {% endcapture %}

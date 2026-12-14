@@ -103,6 +103,10 @@ header-actions .account-popover,
 header-actions .account-drawer {
   display: none !important;
 }
+/* Keeps the item count on the corner of the cart icon. */
+.header-actions__cart-icon {
+  display: block;
+}
 #header-component {
   border-bottom: 1px solid #9ba8c433;
   background: var(--dgg-beige);

@@ -98,7 +98,9 @@ h2{
 
 /* Header */
 
-header-actions {
+/* The cart button shows on every page. The account button stays hidden (2026-12-14). */
+header-actions .account-popover,
+header-actions .account-drawer {
   display: none !important;
 }
 #header-component {

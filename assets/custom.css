@@ -107,6 +107,19 @@ header-actions .account-drawer {
 .header-actions__cart-icon {
   display: block;
 }
+/* Cart: the remove button shows as a plain bin icon, not a black block (2026-12-14). */
+.button.cart-items__remove {
+  background-color: transparent;
+  color: var(--color-foreground);
+  padding: 0;
+  width: var(--minimum-touch-target);
+  height: var(--minimum-touch-target);
+  box-shadow: none;
+}
+/* Cart: no reviews block inside the cart drawer (2026-12-14). */
+#jdgm-cart-drawer-widget {
+  display: none !important;
+}
 #header-component {
   border-bottom: 1px solid #9ba8c433;
   background: var(--dgg-beige);

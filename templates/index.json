@@ -606,12 +606,58 @@
         "padding-block-start": 0,
         "padding-block-end": 0
       }
+    },
+    "custom_section_frame": {
+      "type": "custom-section",
+      "custom_css": [
+        ".column-image {justify-content: center;}",
+        ".column-image img {border-radius: 16px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2); max-width: 448px;}"
+      ],
+      "name": "Custom Section",
+      "settings": {
+        "content_key": "",
+        "bg_type": "solid",
+        "background_color": "#ffffff",
+        "center_content": false,
+        "background_gradient": "linear-gradient(135deg, #9FAECC 0%, #E8C547 100%)",
+        "gap_desktop": 24,
+        "gap_mobile": 40,
+        "pt_desktop": 64,
+        "prl_desktop": 24,
+        "pb_desktop": 64,
+        "pt_mobile": 80,
+        "prl_mobile": 20,
+        "pb_mobile": 80,
+        "additional_css": "",
+        "column_1_align_desktop": "top",
+        "column_1_html": "",
+        "column_1_image": "shopify://shop_images/engraved-frame-in-loving-memory.png",
+        "column_1_image_first": "image_first",
+        "column_1_img_pt": 0,
+        "column_1_img_prl": 0,
+        "column_1_img_pb": 0,
+        "show_column_2": true,
+        "column_2_align_desktop": "center",
+        "column_2_html": "<div class=\"frame-feature\">\n  <h2>A frame for the memorial page</h2>\n  <p>The guide has an \"In Loving Memory\" page made to be framed. This hand-painted wood frame holds it, with your dog's name engraved along the bottom.</p>\n  <p>Each frame is made to order in California and ships within 5 to 7 days.</p>\n  <p><a class=\"frame-feature__button\" href=\"/products/engraved-memorial-frame\">See the frame</a></p>\n</div>\n<style>\n  .frame-feature p { font-size: 16px; font-weight: 500; }\n  .frame-feature h2 { margin-top: 0; margin-bottom: 24px; }\n  .frame-feature__button { display: inline-block; margin-top: 8px; padding: 15px 32px; border-radius: 999px; background: var(--dgg-blue); color: #ffffff; font-size: 16px; font-weight: 600; text-decoration: none; transition: all 0.3s ease; }\n  .frame-feature__button:hover { background: var(--dgg-dark-blue); color: #ffffff; }\n  @media screen and (max-width: 480px) { .frame-feature h2 { font-size: 30px; } .frame-feature__button { display: block; text-align: center; } }\n</style>",
+        "column_2_image_first": "image_first",
+        "column_2_img_pt": 0,
+        "column_2_img_prl": 0,
+        "column_2_img_pb": 0,
+        "show_column_3": false,
+        "column_3_align_desktop": "top",
+        "column_3_html": "<h2>Column 3</h2>\n<p>Add HTML here.</p>",
+        "column_3_image_first": "image_first",
+        "column_3_img_pt": 0,
+        "column_3_img_prl": 0,
+        "column_3_img_pb": 0
+      }
     }
   },
   "order": [
     "homepage_hero_mnrej3",
     "custom_section_XgkMHw",
     "featured_product_information_WF8iwK",
+    "custom_section_frame",
     "custom_section_GR9xci",
     "custom_section_Nkwhwb",
     "custom_section_GLJ6PK",
